@@ -1,24 +1,11 @@
 # setup-collie
 
-The `meshcloud/setup-collie` action is a composite action that sets up [collie cli](https://github.com/meshcloud/collie-cli) in your GitHub Actions workflow.
+> ⚠️ **This action is deprecated and no longer maintained.**
+>
+> The [collie CLI](https://github.com/meshcloud/collie-cli) has been sunset. As a result, this `setup-collie` action is also deprecated and will no longer receive updates or bug fixes. We recommend removing any workflows that use this action.
 
-# Usage
+---
 
-This action only supports `ubuntu-latest` GitHub Actions runners.
-
-The default configuration installs the latest version of collie cli.
-
-```
-steps:
-- uses: meshcloud/setup-collie@v1
-```
-
-# Inputs
-The action supports the following inputs:
-- `collie-version` (optional): Fix a specific version of collie cli. Example `v1.3.0`. If no version is given, it will default to latest.
-
-# Outputs
-This action does not configure any outputs.
-
+The `meshcloud/setup-collie` action was a composite action that set up [collie cli](https://github.com/meshcloud/collie-cli) in your GitHub Actions workflow.
 
 <p align="center"><b>Made with ❤️ by <a href="https://meshcloud.io/?ref=gh-collie">meshcloud</a></b></p>
