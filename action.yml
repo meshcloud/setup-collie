@@ -1,5 +1,5 @@
 name: 'meshcloud - Setup collie'
-description: 'Sets up collie cli in your GitHub Actions workflow.'
+description: 'DEPRECATED: Sets up collie cli in your GitHub Actions workflow. The collie CLI has been sunset and this action is no longer maintained.'
 inputs:
   collie-version:
     description: 'The version of collie cli that this action will set up.'
@@ -8,6 +8,10 @@ inputs:
 runs:
   using: "composite"
   steps:
+    - name: Deprecation warning
+      shell: bash
+      run: |
+        echo "::warning::The meshcloud/setup-collie action is deprecated. The collie CLI has been sunset and this action is no longer maintained. Please remove this action from your workflow."
     - name: Create local bin folder and add it to Path
       shell: bash
       run: |
